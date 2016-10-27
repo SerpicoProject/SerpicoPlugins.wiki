@@ -1,6 +1,7 @@
 # Plugin Structure
 
-Plugins should be added to the plugins directory of Serpico. At a minimum they require a plugin.json file which has the following:
+## plugin.json - Description File (Required)
+A plugin.json file is the only requirement for a plugin. The following is an example plugin.json:
 ```
 {
   "name": "TestPlugin",
@@ -26,3 +27,20 @@ The values above are:
 
 > _admin_view_: Should the plugin be accessible from the administration menu.
 
+## Views
+
+Plugins can have their own views and pages written using HAML. The view should describe what the pages of the plug-in look like. To add views:
+
+1. Create a view directory
+
+2. Add the proper routes in routes.rb
+
+See (example)[https://github.com/SerpicoProject/SerpicoPlugins/tree/master/TestPlugin/views].
+
+## Routes
+
+Plugins can have their own routes. Routes add functionality written in Ruby.
+
+## Setup.sh
+
+Plugins can have prerequisites to install. These commands should be added as setup.sh. This can include Gems or other repositories.
