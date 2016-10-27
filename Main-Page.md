@@ -47,6 +47,6 @@ Plugins can have prerequisites to install. These commands should be added as set
 
 ## Example plugins
 
-[TestPlugin](https://github.com/SerpicoProject/SerpicoPlugins/tree/master/TestPlugin) - The most basic plugin example
+[TestPlugin](https://github.com/SerpicoProject/SerpicoPlugins/tree/master/TestPlugin) - The most basic plugin example.
 
 [ExtraFindings](https://github.com/SerpicoProject/SerpicoPlugins/tree/master/ExtraFindings) - A more complicated example to include other findings.
