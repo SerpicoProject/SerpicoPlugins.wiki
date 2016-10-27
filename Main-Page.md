@@ -13,6 +13,7 @@ Plugins should be added to the plugins directory of Serpico. At a minimum they r
 ```
 
 The values above are:
+
 _Name_: Name of the plugin, cannot contain spaces.
 
 _Description_: Describes the function of the plugin.
