@@ -6,7 +6,7 @@ A plugin.json file is the only requirement for a plugin. The following is an exa
 {
   "name": "TestPlugin",
   "description": "Test Plugin is a test.",
-  "link":"/TestPlugin/hello",
+  "link": "/TestPlugin/hello",
   "enabled": false,
   "report_view": false,
   "admin_view": false
